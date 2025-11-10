@@ -1,0 +1,143 @@
+/*:root{
+		--color_primario:#8527ab;
+		--altura_header:80px;
+		--padding_left_right:2rem;
+		--ancho_maximo:1200px;
+	}*/
+	*{
+	margin:0;
+	padding: 0;
+	box-sizing: border-box;
+
+}
+body{
+	/*background-color: #cc3300;*/
+	font-family: sans-serif;
+
+}
+a{
+	text-decoration: none;
+}
+
+ul{
+	list-style: none
+}
+.header{
+	height: 80px;
+	/*background-color: #cc3300;/*celeste oscuro*/
+
+}
+.navbar{
+	height:100%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	padding:0 2rem;
+}
+.menu_hamburguesa{
+	display: none;
+}
+.menu_hamburguesa:checked + .ul_links{
+	height: 300px;
+}
+.logo{
+	color:navy;
+}
+.links{
+	color: navy;
+	font-size: 1rem;
+	font-weight: bold;
+}
+.ul_links{
+	width: 100%;
+	/*background-color:#cc3300;*/
+	position: absolute;
+	top: 80px;
+	left: 0;
+	height: 0;
+	overflow: hidden;
+	/*height: calc(100vh-80px);*/
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap:3rem;
+	transition: all .3s;
+}
+.list_icon{
+	/*color:navy;*/
+	cursor: pointer;
+
+}
+.links:hover{
+		color: light blue;
+	}
+@media(min-width: 768px){
+	.label_hamburguesa{
+		display: none;
+	}
+	.ul_links{
+		position: static;
+		width: auto;
+		height: auto;
+		flex-direction: row;
+		gap:2rem;
+		color: navy;
+		/*background-color: #cc3300;*/
+	}
+	.links{
+		font-size: 1.2rem;
+		padding: .2rem .7rem;
+
+	}
+
+	.links:hover{
+		color: red;
+	}
+	
+}
+	
+body{
+	margin: 0;
+	font-family: arial,sans-serif;
+	background: #f0f0f0;
+}
+.carousel-container{
+	position: relative;
+	width: 100%;
+	max-width: 800px;
+	margin: 50px auto;
+	overflow: hidden;
+	border-radius: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.carousel{
+	display: flex;
+	width: 500%;
+	transition: transform 0.5s ease-in-out;
+}
+.carousel img{
+	width: 100%;
+	height: auto;
+}
+.carousel-wrapper{
+	animation: autoSlide 12s infinite;
+}
+.carousel-container:hover .carousel-wrapper{
+	animation-play-state: paused;
+
+	}
+	@keyframes autoSlide{
+		0% {transform: translateX(0%);}
+		20% {transform: translateX(-100%);}
+		40% {transform: translateX(-200%);}
+		60% {transform: translateX(-300%);}
+		80% {transform: translateX(-400%);}
+		100% {transform: translateX(0%);}
+}
+@media (max-width: 468px){
+	.carousel-container{
+		display: none;
+	}
+}		

@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  position: relative;
+  background-color: #00FFFF;
+  color: red;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+}
+
+.menu-toggle {
+  font-size: 28px;
+  background: none;
+  border: none;
+  color: red;
+  cursor: pointer;
+  display: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: red;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* 🔵 Efecto hover (cambia color al apuntar con el mouse) */
+.nav-links a:hover {
+  color: #00bcd4;          /* cambia el color del texto */
+}
+
+/* --- RESPONSIVE (para celulares) --- */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 60px; /* se despliega hacia abajo del navbar */
+    left: 0;
+    width: 100%;
+    background-color: #00ffff;
+    flex-direction: column;
+    display: none;
+    text-align: center;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+
+  .nav-links.active {
+    display: flex;
+    animation: slideDown 0.3s ease forwards;
+  }
+
+  .nav-links li {
+    padding: 15px 0;
+    border-bottom: 1px solid #555;
+  }
+
+  /* 🌈 Efecto hover en versión móvil (cambia fondo y texto) */
+  .nav-links li:hover {
+    background-color: #555;
+  }
+
+  .nav-links li:hover a {
+    color: #00bcd4;
+  }
+
+  /* Animación de despliegue hacia abajo */
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+.header, .navbar {
+  position: relative;
+  z-index: 1000; /* 👈 Esto hace que el menú esté por encima */
+}

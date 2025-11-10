@@ -1,0 +1,41 @@
+body{
+	margin: 0;
+	font-family: arial,sans-serif;
+	background: #f0f0f0;
+}
+.carousel-container{
+	position: relative;
+	width: 50%;
+	max-width: 400px;
+	margin: 50px auto;
+	overflow: hidden;
+	border-radius: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.carousel{
+	display: flex;
+	width: 300%;
+	transition: transform 0.5s ease-in-out;
+}
+
+.carousel img{
+	width: 100%;
+	height: auto;
+}
+.carousel-wrapper{
+	animation: autoSlide 12s infinite;
+}
+.carousel-container:hover .carousel-wrapper{
+	animation-play-state: paused;
+
+	}
+	@keyframes autoSlide{
+		0% {transform: translateX(0%);}
+		33% {transform: translateX(-100%);}
+		66% {transform: translateX(-200%);}
+		100% {transform: translateX(0%);}
+}
+.carrusel {
+  position: relative;
+  z-index: 1; /* 👈 Esto lo mantiene detrás del menú */
+}

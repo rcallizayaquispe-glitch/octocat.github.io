@@ -1,0 +1,93 @@
+*{
+	margin:0;
+	padding: 0;
+	box-sizing: border-box;
+
+}
+body{
+	background-color: #e4fbfb;
+	font-family: sans-serif;
+
+}
+a{
+	text-decoration: none;
+}
+
+ul{
+	list-style: none
+}
+.header{
+	height: 80px;
+	background-color: #aedddd;/*celeste oscuro*/
+
+}
+.navbar{
+	height:100%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	padding:0 2rem;
+}
+.menu_hamburguesa{
+	display: none;
+}
+.menu_hamburguesa:checked + .ul_links{
+	height: 300px;
+}
+.logo{
+	color:navy;
+}
+.links{
+	color: navy;
+	font-size: 1rem;
+	font-weight: bold;
+}
+.ul_links{
+	width: 100%;
+	background-color:#e4fbfb;
+	position: absolute;
+	top: 80px;
+	left: 0;
+	height: 0;
+	overflow: hidden;
+	/*height: calc(100vh-80px);*/
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap:3rem;
+	transition: all .3s;
+}
+.list_icon{
+	color:navy;
+	cursor: pointer;
+
+}
+.links:hover{
+		color: blue;
+	}
+@media(min-width: 768px){
+	.label_hamburguesa{
+		display: none;
+	}
+	.ul_links{
+		position: static;
+		width: auto;
+		height: auto;
+		flex-direction: row;
+		gap:2rem;
+		color: navy;
+		background-color: #aedddd;
+	}
+	.links{
+		font-size: 1.2rem;
+		padding: .2rem .7rem;
+
+	}
+
+	.links:hover{
+		color: blue;
+	}
+	
+}

@@ -1,0 +1,146 @@
+/*
+--------------------------------------
+Estilos Generales (Válidos para todas las vistas, principalmente Laptop)
+--------------------------------------
+*/
+/* {
+box-sizing: border-box; /* Facilita el cálculo de anchos y paddings 
+margin: 0;
+padding: 0;
+font-family: Arial, sans-serif;
+}
+body {
+background-color: #f4f4ff;
+}
+header {
+background-color: #6666ff;
+color: white;
+padding: 10px 20px;
+text-align: center;
+}
+.menu {
+list-style: none;
+padding: 0;
+display: flex; /* Alinea los elementos del menú en una fila 
+justify-content: center; /* Centra el menú horizontalmente 
+}
+.menu li a {
+color: white;
+text-decoration: none;
+padding: 10px 15px;
+display: block;
+}
+.menu li a:hover {
+background-color: #575757;
+}
+article {
+padding: 20px;
+margin: 20px auto;
+max-width: 100%;/*puede ser 1200px
+background-color: white;
+border-radius: 8px;
+box-shadow: 0 6px 4px rgba(0,0,0,0.1);
+}
+/* Estilos para la estructura de columnas 
+.fila {
+display: flex;
+flex-wrap: wrap; /* Permite que las columnas salten de línea en
+pantallas más pequeñas 
+max-width: 100%;
+margin: 0 auto;
+padding: 0 10px;
+}
+.columna {
+/* Por defecto: 4 columnas en desktop/laptop (100% / 4 = 25%) 
+width: 24%;
+padding: 10px;
+text-align: center;
+}
+.columna h2 {
+color: #fa0;
+margin-bottom: 10px;
+}
+.columna img {
+width: 100%; /* La imagen ocupa todo el ancho de su columna 
+height: 300px;
+max-width: 250px; /* Limita el tamaño máximo de la imagen 
+border-radius: 10px;
+margin: 10px 0;
+}
+footer {
+background-color: #333;
+color: white;
+text-align: center;
+padding: 15px 0;
+margin-top: 20px;
+}*/
+.seccion-texto {
+padding: 20px;
+margin: 20px;
+border: 1px solid #ccc;
+border-radius: 8px;
+background-color: white;
+}
+#formulario-contacto label {
+display: block; /* Cada etiqueta en su propia línea */
+margin-top: 0px;
+font-weight: bold;
+}
+#formulario-contacto textarea {
+width: 100%;
+padding: 10px;
+margin-top: 5px;
+box-sizing: border-box; /* Importante para que el padding no desborde el ancho */
+border: 1px solid #ccc;
+border-radius: 4px;
+}
+.botones-form {
+display: flex;
+gap: 15px;
+margin-top: 20px;
+}
+#btn-enviar, #btn-borrar {
+padding: 10px 20px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+font-weight: bold;
+flex-grow: 1; /* Para que ocupen el mismo espacio */
+}
+#btn-enviar {
+background-color: #4caf50; /* Verde */
+color: white;
+}
+#btn-borrar {
+background-color: #f44336; /* Rojo de advertencia */
+color: white;
+}
+/*
+--------------------------------------
+Media Query para Tablet (Pantallas hasta 768px de ancho)
+--------------------------------------
+*/
+@media screen and (max-width: 768){
+	.columna{
+		width: 45%;
+	}
+	.menu{
+		flex-direction: column;
+		align-items: center;
+	}
+	.menu li{
+		margin: 5px 0;
+	}
+}
+@media screen and (max-width: 468px){
+	.columna{
+		width: 68%;
+	}
+	.menu{
+		flex-direction: column;
+		align-items: center;
+	}
+	.menu li{
+		margin: 5px 0;
+	}
+}
